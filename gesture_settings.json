@@ -1,0 +1,7 @@
+{
+    "sensitivity": 0.7709724238026123,
+    "show_help": true,
+    "max_hands": 2,
+    "detection_confidence": 0.75,
+    "recognition_mode": "rule"
+}
